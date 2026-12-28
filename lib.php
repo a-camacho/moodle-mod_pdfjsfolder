@@ -48,7 +48,6 @@ function pdfjsfolder_supports($feature) {
          FEATURE_COMPLETION_TRACKS_VIEWS => true,
          FEATURE_GROUPS => false,
          FEATURE_GROUPINGS => false,
-         FEATURE_GROUPMEMBERSONLY => true,
          FEATURE_MOD_ARCHETYPE => MOD_ARCHETYPE_RESOURCE,
          FEATURE_MOD_INTRO => true,
          FEATURE_BACKUP_MOODLE2 => true,
